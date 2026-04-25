@@ -1,2 +1,2 @@
-# Landing-page-Wedthesis
+# Landing-page-Webthesis
 First project
