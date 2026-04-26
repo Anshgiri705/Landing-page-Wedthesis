@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join IronCore Fitness | Start Your Journey</title>
+    <meta name="description" content="Sign up for IronCore Fitness today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo" style="text-decoration:none;">IRONCORE</a>
+        <nav class="nav-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#programs">Programs</a>
+            <a href="index.html#pricing">Pricing</a>
+        </nav>
+        <button class="mobile-menu-btn" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="join-section">
+            <div class="join-form-container reveal">
+                <h2>BECOME A MEMBER</h2>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Registration successful! Welcome to IronCore.'); window.location.href='index.html';">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="plan">Select Membership Plan</label>
+                        <select id="plan" name="plan" class="form-control" required>
+                            <option value="">-- Choose a Plan --</option>
+                            <option value="basic">Basic - $49/mo</option>
+                            <option value="pro">Pro - $89/mo (Most Popular)</option>
+                            <option value="elite">Elite - $149/mo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="goal">Primary Fitness Goal</label>
+                        <select id="goal" name="goal" class="form-control">
+                            <option value="strength">Build Strength / Muscle</option>
+                            <option value="weightloss">Weight Loss / Toning</option>
+                            <option value="endurance">Improve Endurance</option>
+                            <option value="general">General Health</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">Confirm Registration</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">IRONCORE</div>
+                <p>123 Muscle Ave, Fit City, FC 90210</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>QUICK LINKS</h4>
+                    <a href="index.html#about">About Us</a>
+                    <a href="index.html#programs">Programs</a>
+                    <a href="index.html#pricing">Pricing</a>
+                </div>
+                <div class="link-group">
+                    <h4>HOURS</h4>
+                    <p>Members: 24/7</p>
+                    <p>Staffed: Mon-Fri 6AM-9PM</p>
+                    <p>Sat-Sun 8AM-6PM</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IronCore Fitness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
